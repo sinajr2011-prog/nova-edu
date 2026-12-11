@@ -1,4 +1,4 @@
-# Nova-Edu
+# <img src="nova-edu.svg" align="absmiddle" alt="nova-edu" />
 
 > Path to a top specialized Iranian educational model — not a generic chatbot clone.
 
